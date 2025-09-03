@@ -1,0 +1,45 @@
+{
+  "prompt": {
+    "title": "Stormtrooper Selfie Log – Lost Shuttle Keys",
+    "description": "A hyper-realistic, selfie-style handheld video of a stormtrooper stranded on a rocky alien plateau at dusk. The scene is cinematic, detailed, and slightly humorous.",
+    "scene": {
+      "setting": "Quiet, rugged alien plateau at dusk. Jagged black rocks, metallic debris, and faint dust carried by cold wind.",
+      "sky": "Orange fading into deep violet, storm clouds drifting slowly.",
+      "shuttle": "Imperial Lambda-class shuttle resting unevenly with ramp extended, floodlights glowing pale white. Scratched, weather-worn hull."
+    },
+    "characters": [
+      {
+        "name": "Stormtrooper (narrator)",
+        "appearance": "Full white plastoid armor, glossy reflections of purple and amber sunset, helmet on.",
+        "action": "Holds camera at arm’s length, shaky handheld movement, weary body language.",
+        "dialogue": "So… we can’t leave. Because Greg lost the shuttle keys."
+      },
+      {
+        "name": "Greg (stormtrooper)",
+        "appearance": "Similar armor, pacing anxiously, kicking rocks, gesturing defensively.",
+        "dialogue": "I didn’t lose them, I just… can’t remember where I put them."
+      }
+    ],
+    "camera": {
+      "style": "Handheld selfie POV, shaky realism.",
+      "movements": [
+        "Starts on narrator’s helmeted face",
+        "Pans clumsily to Greg pacing",
+        "Camera sags briefly, then lifts back",
+        "Lingers on alien horizon to emphasize isolation"
+      ]
+    },
+    "audio": {
+      "atmosphere": "Soft whistling wind, muffled vocoder breathing, faint shuttle hum."
+    },
+    "visual_style": {
+      "grading": "Cinematic, high contrast, muted tones. Slight desaturation except warm sunset glow and shuttle lights.",
+      "realism": "Photorealistic textures, subtle dust particles, scratches on armor and shuttle."
+    },
+    "format": {
+      "aspect_ratio": "16:9",
+      "duration": "8 seconds",
+      "quality": "Ultra photorealistic, cinematic"
+    }
+  }
+}
